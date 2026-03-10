@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Mahasiswa</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+.hero{
+    background: #f8f9fa;
+    padding: 80px 0;
+}
+.profile-img{
+    width:150px;
+    border-radius:50%;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="#">My Portfolio</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-center">
+<div class="container">
+
+<img src="https://via.placeholder.com/150" class="profile-img mb-3">
+
+<h2>Raihan Fatih</h2>
+<p class="lead">Mahasiswa Sistem Informasi</p>
+
+<button class="btn btn-primary">Download CV</button>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container mt-5">
+<h3 class="text-center mb-4">Tentang Saya</h3>
+
+<table class="table table-bordered">
+<tr>
+<th>Nama</th>
+<td>Raihan Fatih</td>
+</tr>
+
+<tr>
+<th>Jurusan</th>
+<td>Sistem Informasi</td>
+</tr>
+
+<tr>
+<th>Status</th>
+<td><span class="badge bg-success">Mahasiswa Aktif</span></td>
+</tr>
+
+<tr>
+<th>Minat</th>
+<td>Web Development, UI Design</td>
+</tr>
+
+</table>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container mt-5">
+<h3 class="text-center mb-4">Skills</h3>
+
+<ul class="list-group">
+
+<li class="list-group-item d-flex justify-content-between">
+HTML
+<span class="badge bg-primary">Intermediate</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+CSS
+<span class="badge bg-primary">Intermediate</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+Bootstrap
+<span class="badge bg-success">Good</span>
+</li>
+
+<li class="list-group-item d-flex justify-content-between">
+C++
+<span class="badge bg-warning">Basic</span>
+</li>
+
+</ul>
+</section>
+
+<!-- PROJECT -->
+<section id="projects" class="container mt-5">
+<h3 class="text-center mb-4">Projects</h3>
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<div class="card">
+
+
+<div class="card-body">
+<h5 class="card-title">Anime List Website</h5>
+<p class="card-text">Website daftar anime favorit.</p>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+Detail
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card">
+
+
+<div class="card-body">
+<h5 class="card-title">Trash2Craft</h5>
+<p class="card-text">Aplikasi ide daur ulang barang bekas.</p>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+Detail
+</button>
+
+</div>
+</div>
+</div>
+
+<div class="col-md-4 mb-3">
+<div class="card">
+
+
+<div class="card-body">
+<h5 class="card-title">Tic Tac Toe C++</h5>
+<p class="card-text">Game sederhana menggunakan C++.</p>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+Detail
+</button>
+
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="projectModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Detail Project</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+Ini adalah contoh project yang pernah saya buat selama kuliah.
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="container mt-5">
+<h3 class="text-center mb-4">Contact</h3>
+
+<div class="alert alert-info">
+Silakan hubungi saya melalui form berikut.
+</div>
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">Nama</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Pesan</label>
+<textarea class="form-control"></textarea>
+</div>
+
+<button class="btn btn-success">Kirim</button>
+
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+© 2026 Raihan Fatih | Portfolio Mahasiswa
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+```
